@@ -17,6 +17,8 @@ photos:
     caption: "SmartSolar at 9:20 AM: 173 W in, battery 13.56 V, 12.1 A, bulk charge."
   - file: 2026-11-25/06-refugio.jpg
     caption: Refugio SB, recommended by the camp host. Parking lot right at the waterline, lots of storm debris.
+  - file: 2026-11-25/07-brian-woodward.jpg
+    caption: On the drive home, trying to beat the traffic, we took a detour and guess who we saw... Brian Woodward!!
 ---
 
 Night 1 was a success. We arrived at 3:30 PM and had the TOWR set up and collecting by 4:10 PM. Getting efficient!! Did GCPs as well. The camp host gave us a site to sleep.
