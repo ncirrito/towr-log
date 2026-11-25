@@ -1,6 +1,7 @@
 # TOWR Field Log
 
 Daily updates, site photos and field notes from the statewide TOWR deployment.
+Live at https://ncirrito.github.io/towr-log/
 A static site built by `build.py` and published with GitHub Pages on every push
 to `main`.
 
