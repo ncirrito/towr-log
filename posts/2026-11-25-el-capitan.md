@@ -19,7 +19,7 @@ photos:
     caption: Refugio SB, recommended by the camp host. Parking lot right at the waterline, lots of storm debris.
 ---
 
-Night 1 was a success. We arrived at 3:30 PM and had the TOWR set up and collected by 4:10 PM. Getting efficient!! Did GCPs as well. The camp host gave us a site to sleep.
+Night 1 was a success. We arrived at 3:30 PM and had the TOWR set up and collecting by 4:10 PM. Getting efficient!! Did GCPs as well. The camp host gave us a site to sleep.
 
 Woke up this morning to the sound of crashing waves as the swell filled in. The beach is sandy with a small cobble riprap section before a walking path. About 35-40m wide at low tide. Derek was able to get logged in via remote access and help reduce power consumption even more this morning. Solar is set up and pulling in about 173W as of 9:20 AM. Awesome!! Overall, great location and super secure.
 
