@@ -28,3 +28,5 @@ Woke up this morning to the sound of crashing waves as the swell filled in. The 
 Spoke with the camp host and he will send daily updates while we travel back to SD. He also told us to check out Refugio SB a bit further north. See photo below. The parking lot is right at the waterline.
 
 We are now en route back to SIO.
+
+While driving home, we spotted a wild Brian Woodward and family!! 
