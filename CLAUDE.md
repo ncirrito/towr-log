@@ -68,6 +68,7 @@ front-matter order, so reorder the `photos:` list to change the layout.
   `templates/index.html`; `build.py` only does string substitution on the
   `{{PLACEHOLDER}}` tokens.
 - Fonts are the system stack (no web fonts); the user asked for a plain look, so keep it that way.
+- Palette is earthy by request: sand background, driftwood text, kelp-green accent (site names, title), rust for day labels and the quote bar, sea blue-gray in the coastline band under the masthead. Dark mode is the warm-brown version of the same set.
 
 ## Local environment
 
