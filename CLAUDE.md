@@ -67,7 +67,7 @@ front-matter order, so reorder the `photos:` list to change the layout.
   click, a trip index that anchors to `#<post-slug>`. All CSS and JS live in
   `templates/index.html`; `build.py` only does string substitution on the
   `{{PLACEHOLDER}}` tokens.
-- Fonts come from Google Fonts (Bricolage Grotesque, Public Sans, IBM Plex Mono).
+- Fonts are the system stack (no web fonts); the user asked for a plain look, so keep it that way.
 
 ## Local environment
 
