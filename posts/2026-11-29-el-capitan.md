@@ -8,7 +8,7 @@ photos:
   - file: 2026-11-29/01-van-loaded.jpg
     caption: "The rental van, loaded and ready to roll at 8:30 this morning."
   - file: 2026-11-29/02-tower-up-afternoon.jpg
-    caption: "Hallie at El Capitán with the tower still up, right before we started taking it down."
+    caption: "Hallie and I at El Capitán with the tower still up, right before we started taking it down."
   - file: 2026-11-29/03-tower-lowered-dusk.jpg
     caption: "Mast lowered and hitched to the van. Under 40 minutes!"
 ---
