@@ -1,20 +1,18 @@
 ---
-title: Pickup day
+title: Travel day!
 date: 2026-11-29
 day: 5
 site: El Capitán State Beach
 author: Nick
 photos:
   - file: 2026-11-29/01-van-loaded.jpg
-    caption: "Morning in San Diego: van loaded with the Pelican case, boots, and camping gear, ready for the drive north."
+    caption: "The rental van, loaded and ready to roll at 8:30 this morning."
   - file: 2026-11-29/02-tower-up-afternoon.jpg
-    caption: "Back at El Capitán mid-afternoon. Tower still up and collecting right up until we pulled it, lidar and camera on the mast, mackerel sky over the water."
+    caption: "Hallie at El Capitán with the tower still up, right before we started taking it down."
   - file: 2026-11-29/03-tower-lowered-dusk.jpg
-    caption: "Mast lowered and hitched to the van by dusk. El Capitán deployment complete."
+    caption: "Mast lowered and hitched to the van. Under 40 minutes!"
 ---
 
-Drove up from San Diego this morning and got back to El Capitán in the afternoon. The TOWR was exactly as we left it: upright, powered, and still collecting. Four nights of continuous data at this site.
+Travel day! Picked up rental van from AJ at 8:30 this morning. Got on the road nice and early and made it to Santa Barbara with little traffic. Hallie and I got the tower disassembled and hooked up under 40 minutes. Not too bad!
 
-Lowered the mast, packed up the solar and the cones, and had everything hitched and road-ready by dusk. Big thanks to camp host Steve for keeping an eye on the tower all weekend.
-
-Tomorrow we continue north to the next site.
+Made it to Los Osos on the central coast. Staying with our gracious friends Sierra, Luke and Macie. Van is plenty spacious and we're psyched!
