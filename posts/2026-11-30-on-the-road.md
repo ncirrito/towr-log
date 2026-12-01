@@ -15,6 +15,8 @@ photos:
     caption: "4:28 PM. A beach in Fort Bragg (not our site). Big waves, lots of foam."
   - file: 2026-11-30/05-bluff-cypress.jpg
     caption: "Cypress on the bluff."
+  - file: 2026-11-30/06-hotel-soup.jpg
+    caption: "6:15 PM. Canned lentil soup in a hotel mug. Dinner of champions."
 ---
 
 *Mon, Nov 30, 7:30 AM PST*
@@ -32,3 +34,5 @@ So far weather held off with light sprinkle in the morning, and now sun is shini
 *Mon, Nov 30, 6:00 PM PST*
 
 13 hour shift has come to a conclusion. Really pretty drive up to Fort Bragg. Stark contrast going from Oakland to all the lush forest up here. Waves are massive and water is super foamy. Excited to get the tower up and collecting data tomorrow bright and early!
+
+Got a hotel since it's raining and late. Never been so excited for soup and a shower!
