@@ -14,7 +14,7 @@ photos:
   - file: 2026-12-01/04-sand.jpg
     caption: "Sand grab at MHW. Dark, grainy stuff."
   - file: 2026-12-01/05-gcps-low-tide.jpg
-    caption: "11:33 AM. Hallie on GCPs at low tide. State Parks excavator at work on the lagoon outlet in the back."
+    caption: "11:33 AM. Taking GCPs at low tide. State Parks excavator at work on the lagoon outlet in the back."
   - file: 2026-12-01/06-van-and-tower.jpg
     caption: "12:51 PM. Van and tower collecting. Weather is perfect."
 ---
