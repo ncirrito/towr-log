@@ -6,15 +6,15 @@ site: Fort Bragg
 author: Nick
 photos:
   - file: 2026-11-30/01-trailer-rainy-lot.jpg
-    caption: "6:49 AM: van and trailer in a wet parking lot after the morning sprinkle."
+    caption: "6:49 AM. Wet lot, light sprinkle, van and trailer ready to go."
   - file: 2026-11-30/02-nick-driving-101.jpg
-    caption: "7:18 AM: thumbs up, sun out, northbound on the 101."
+    caption: "7:18 AM. Sun came out on the 101."
   - file: 2026-11-30/03-arrived-fort-bragg.jpg
-    caption: "4:16 PM: van and trailer parked in Fort Bragg, puddles from the day's rain."
+    caption: "4:16 PM. Parked in Fort Bragg."
   - file: 2026-11-30/04-fort-bragg-surf.jpg
-    caption: "4:28 PM: massive surf and a super foamy beach at the site. Rocks, headland, and whitewater all the way out."
+    caption: "4:28 PM. A beach in Fort Bragg (not our site). Big waves, lots of foam."
   - file: 2026-11-30/05-bluff-cypress.jpg
-    caption: "Wind-sculpted cypress hanging on at the edge of the bluff above the beach."
+    caption: "Cypress on the bluff."
 ---
 
 *Mon, Nov 30, 7:30 AM PST*
@@ -31,4 +31,4 @@ So far weather held off with light sprinkle in the morning, and now sun is shini
 
 *Mon, Nov 30, 6:00 PM PST*
 
-13 hour shift has come to a conclusion. Really pretty drive up to Fort Bragg. Waves are massive and water is super foamy. Excited to get the tower up and collecting data tomorrow bright and early!
+13 hour shift has come to a conclusion. Really pretty drive up to Fort Bragg. Stark contrast going from Oakland to all the lush forest up here. Waves are massive and water is super foamy. Excited to get the tower up and collecting data tomorrow bright and early!
