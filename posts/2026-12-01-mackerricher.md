@@ -17,6 +17,12 @@ photos:
     caption: "11:33 AM. Taking GCPs at low tide."
   - file: 2026-12-01/06-van-and-tower.jpg
     caption: "12:51 PM. Van and tower collecting. Weather is perfect."
+  - file: 2026-12-01/07-tower-dusk.jpg
+    caption: "4:32 PM. Tower at dusk, still collecting. Surf is up."
+  - file: 2026-12-01/08-lagoon-outlet.jpg
+    caption: "4:40 PM. The lagoon outlet, cut through the beach by State Parks."
+  - file: 2026-12-01/09-flooded-underpass.jpg
+    caption: "4:40 PM. Lagoon water up to the road at the underpass."
 ---
 
 Met Terra from State Parks for gate access at 8:30 AM. Drove in on the old railroad and logging road, now turned bike path. Super beautiful drive in. Got access to the closed lot. What a killer view angle!
@@ -28,3 +34,5 @@ Tower is at half mast and weather should be good for the next two days! Setup an
 Looking forward to seeing how high tide looks. Was told that during the king tides the waves were overtopping into the lagoon on the other side of the dune. State Parks crews are working on digging out the northern end for flow since the water is up to the road currently. Exciting!!
 
 Great TOWR day!
+
+**Evening update.** All dialed for the night. Thank god for Derek and his Starlink, because AT&T has no service up here. State Parks didn't allow us to stay overnight with the tower, so we booked a campsite down the road. Just settled in. Hallie is making soup and I'm blogging and catching up on emails. Will check back in tomorrow morning. Goodnight from Fort Bragg.
