@@ -12,7 +12,7 @@ photos:
   - file: 2026-12-02/03-camera-off-mast.jpg
     caption: "3:01 PM. Camera off the mast. Everything got a wipe-down for salt and sea spray."
   - file: 2026-12-02/04-tower-down.jpg
-    caption: "3:13 PM. Dropping the tower, surf still cranking behind me. Photo by Hallie."
+    caption: "3:13 PM. Dropping the tower, surf still cranking behind me."
   - file: 2026-12-02/05-sunset-drive.jpg
     caption: "4:42 PM. The scenic sunset drive south on Highway 1."
   - file: 2026-12-02/06-sunset-cove.jpg
@@ -33,6 +33,6 @@ Rain expected tomorrow morning. Hoping to wait out the storm in the AM, then set
 
 **Evening update.** Took down the TOWR and had to wipe all the salt and sea spray off the sensors. What a crazy environment. Drove down to the district office to drop off the key (talk about a cool office, tucked into the forest). Took a nice scenic sunset drive to our next site. Stopped at the market to get items for carne asada tacos for dinner!
 
-Best part of the night is unpacking all the deployment items to set up the kitchen and sleeping quarters! #vanlife #weneedshowers #lol!!
+Best part of the night is unpacking all the deployment items to set up the kitchen and sleeping quarters! #vanlife
 
 Rain in the forecast for tomorrow. Will take a slow morning and then hopefully set up at either Fort Ross State Historic Park or Sonoma Coast State Beach. Goodnight all, and happy science!
