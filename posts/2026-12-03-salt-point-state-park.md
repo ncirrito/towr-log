@@ -19,7 +19,7 @@ photos:
 
 Woke up at Gerstle Cove Campground in Salt Point State Park. Slow morning.
 
-It rained last night, which is a good thing. It washed all that salt water off the tower after a week of sea spray at MacKerricher!
+It rained last night, which is a good thing. It washed all that salt water off the tower after MacKerricher!
 
 State Parks is awesome. They are letting us connect to AC power at the campground to charge the batteries back up, and since we are not collecting today we can also transfer our large data files over to the backup drives. Shore power is a luxury out here.
 
