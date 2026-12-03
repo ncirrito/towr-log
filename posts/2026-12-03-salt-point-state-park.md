@@ -12,7 +12,7 @@ photos:
   - file: 2026-12-03/03-victron-charging.png
     caption: "8:49 AM. 413 W coming in from AC, batteries in absorption charge. Topping back up."
   - file: 2026-12-03/04-tower-clean.jpg
-    caption: "8:43 AM. Thumbs up for a freshly rinsed tower. Last night's rain washed off all the MacKerricher salt."
+    caption: "8:43 AM. Thumbs up for a freshly rinsed tower. Last night's rain washed off all the salt from MacKerricher."
   - file: 2026-12-03/05-poster-edits.jpg
     caption: "8:55 AM. Office for the morning. Final edits on the AGU poster from the back of the van."
 ---
