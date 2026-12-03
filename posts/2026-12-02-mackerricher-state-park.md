@@ -12,7 +12,7 @@ photos:
   - file: 2026-12-02/03-camera-off-mast.jpg
     caption: "3:01 PM. Camera off the mast. Everything got a wipe-down for salt and sea spray."
   - file: 2026-12-02/04-tower-down.jpg
-    caption: "3:13 PM. Hallie dropping the tower, surf still cranking behind her."
+    caption: "3:13 PM. Dropping the tower, surf still cranking behind me. Photo by Hallie."
   - file: 2026-12-02/05-sunset-drive.jpg
     caption: "4:42 PM. The scenic sunset drive south on Highway 1."
   - file: 2026-12-02/06-sunset-cove.jpg
