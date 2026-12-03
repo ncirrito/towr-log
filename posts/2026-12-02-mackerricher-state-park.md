@@ -21,6 +21,8 @@ photos:
     caption: "7:04 PM. Deployment gear out, kitchen and sleeping quarters going in."
   - file: 2026-12-02/08-tacos.jpg
     caption: "7:45 PM. Hallie on carne asada taco duty. #vanlife"
+  - file: 2026-12-02/09-dinner.jpg
+    caption: "8:15 PM. Dinner is served!! ft. a well-earned Jarritos soda."
 ---
 
 Woke up early and got to the tower around 7:30 AM. Reconnected the solar panels and did a little blue collar work moving the spare tire.
