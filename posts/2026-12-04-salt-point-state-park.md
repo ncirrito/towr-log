@@ -11,7 +11,7 @@ photos:
 
 Another cold morning on Highway 1. The last of the rain passed through early this morning and now the sun is out and shining. Brisk under the trees at Gerstle Cove, no heater in the van, so layers on and straight to the coffee. Beautiful spot though, with the sound of waves crashing against the cliffs in the distance.
 
-The data transfer is still going. It has been slow with these external drives and the large full-frame camera files. Now it is on to the .laz files, which should be quicker. So we sit tight at Salt Point with our coffees and canned soup for breakfast until it finishes, then pack up and head south to start collecting.
+The data transfer is still going. It has been slow with these external drives and the large full-frame camera files. Now it is on to the .laz files, which should be quicker. So we sit tight at Salt Point with our coffees and canned soup for breakfast until it finishes, then pack up and head south to start collecting. Kind of nice how it worked out, though: the rain and the transfer took about the same time, so we were going to be waiting either way and never had to set up or pack down in a storm.
 
 Derek has been great, sending status updates on the transfer. He even woke up early at 7 AM today to let me know where it stood so we could figure out when we can hit the road. A few more hours, we suspect.
 
