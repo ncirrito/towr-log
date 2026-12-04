@@ -16,7 +16,7 @@ photos:
   - file: 2026-12-03/05-poster-edits.jpg
     caption: "8:55 AM. Office for the morning. Final edits on the AGU poster from the back of the van."
   - file: 2026-12-03/06-solar-panels-out.jpg
-    caption: "11:00 AM. Panels out and the electrical cabinet open while we chased down a burnt electrical smell."
+    caption: "11:00 AM. Panels out and the electrical cabinet open while we chased down a burnt electrical smell. Probably a bad inverter."
   - file: 2026-12-03/07-cove-walk.jpg
     caption: "1:26 PM. Afternoon walk with Hallie out to the cove at Salt Point."
   - file: 2026-12-03/08-fly-agaric.jpg
@@ -35,7 +35,7 @@ State Parks is awesome. They are letting us connect to AC power at the campgroun
 
 Spending the morning making my final edits to my AGU poster. Then we will head down to Wright's Beach at Sonoma Coast State Beach for our final deployment before the conference!
 
-**Evening update.** Slow day. Spent a good chunk of it tracking down a burnt electrical smell in the trailer, and the rest babysitting a data transfer: over 1.5 TB going to the spare drive. It has been running since this morning and is still going as I write this.
+**Evening update.** Slow day. Spent a good chunk of it tracking down a burnt electrical smell in the trailer. Found the culprit: probably a bad inverter. I guess no more AC power hookup for us, just solar from here on! The rest of the day went to babysitting a data transfer: over 1.5 TB going to the spare drive. It has been running since this morning and is still going as I write this.
 
 Went on an afternoon walk with Hallie out to the water, and found some really cool mushrooms growing in the forest. Lots of signs for foraging around here.
 
