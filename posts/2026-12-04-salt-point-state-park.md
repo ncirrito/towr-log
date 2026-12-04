@@ -7,6 +7,8 @@ author: Nick
 photos:
   - file: 2026-12-04/01-campsite-morning.jpg
     caption: "8:52 AM. Blue sky over Gerstle Cove Campground. Van doors open, tower hitched, waiting on the transfer to finish."
+  - file: 2026-12-04/02-solar-charging.jpg
+    caption: "10:00 AM. Sun is out, so the panels are out. Charging the batteries at the campsite while the transfer runs."
 ---
 
 Another cold morning on Highway 1. The last of the rain passed through early this morning and now the sun is out and shining. Brisk under the trees at Gerstle Cove, no heater in the van, so layers on and straight to the coffee. Beautiful spot though, with the sound of waves crashing against the cliffs in the distance.
@@ -18,3 +20,5 @@ Derek has been great, sending status updates on the transfer. He even woke up ea
 The forecast is calling for a 6 ft high tide and 8 to 12 ft waves today. Wright's Beach at Sonoma Coast State Beach is the plan for our final deployment before AGU.
 
 Solar only from here on after yesterday's inverter scare, so we are hoping for some sun to go with the swell.
+
+Update, mid morning. The sun is out and the panels are soaking it up. With no more AC we are using the wait to load up the batteries before tonight's deployment. A few more hours on the transfer.
