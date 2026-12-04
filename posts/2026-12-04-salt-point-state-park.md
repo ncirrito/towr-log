@@ -10,7 +10,7 @@ photos:
   - file: 2026-12-04/02-solar-charging.jpg
     caption: "10:00 AM. Sun is out, so the panels are out. Charging the batteries at the campsite while the transfer runs."
   - file: 2026-12-04/03-vent-screen-salt.jpg
-    caption: "10:11 AM. One of the enclosure vent screens after the last deployment. Salt and grime caked into the mesh in the shape of the louvers."
+    caption: "10:11 AM. One of the enclosure vent screens after the last deployment. Salt and grime caked into the mesh."
   - file: 2026-12-04/04-vent-wash.jpg
     caption: "10:24 AM. Rinsing it off with fresh water at the campground spigot."
   - file: 2026-12-04/05-vent-clean.jpg
