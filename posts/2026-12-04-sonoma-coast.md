@@ -16,7 +16,7 @@ photos:
   - file: 2026-12-04/05-vent-clean.jpg
     caption: "10:25 AM. Good as new."
   - file: 2026-12-04/06-goat-rock-beach.jpg
-    caption: "3:37 PM. The view from the bluff at Goat Rock State Beach. A long sandy stretch, big surf, and not a soul on it."
+    caption: "3:37 PM. The view from the bluff at Goat Rock State Beach. A long sandy stretch and big surf."
   - file: 2026-12-04/07-tower-up-bluff.jpg
     caption: "3:37 PM. TOWR up on the turnout above the beach. Set up in under 45 minutes."
 ---
