@@ -7,10 +7,6 @@ author: Nick
 photos:
   - file: 2026-12-04/01-campsite-morning.jpg
     caption: "8:52 AM. Blue sky over Gerstle Cove Campground. Van doors open, tower hitched, waiting on the transfer to finish."
-  - file: 2026-12-04/02-goat-rock-beach.jpg
-    caption: "3:37 PM. The view from the bluff at Goat Rock State Beach. A long sandy stretch, big surf, and not a soul on it."
-  - file: 2026-12-04/03-tower-up-bluff.jpg
-    caption: "3:37 PM. TOWR up on the turnout above the beach. Set up in under 45 minutes."
   - file: 2026-12-04/02-solar-charging.jpg
     caption: "10:00 AM. Sun is out, so the panels are out. Charging the batteries at the campsite while the transfer runs."
   - file: 2026-12-04/03-vent-screen-salt.jpg
@@ -19,6 +15,10 @@ photos:
     caption: "10:24 AM. Rinsing it off with fresh water at the campground spigot."
   - file: 2026-12-04/05-vent-clean.jpg
     caption: "10:25 AM. Good as new."
+  - file: 2026-12-04/06-goat-rock-beach.jpg
+    caption: "3:37 PM. The view from the bluff at Goat Rock State Beach. A long sandy stretch, big surf, and not a soul on it."
+  - file: 2026-12-04/07-tower-up-bluff.jpg
+    caption: "3:37 PM. TOWR up on the turnout above the beach. Set up in under 45 minutes."
 ---
 
 Another cold morning on Highway 1. The last of the rain passed through early this morning and now the sun is out and shining. Brisk under the trees at Gerstle Cove, no heater in the van, so layers on and straight to the coffee. Beautiful spot though, with the sound of waves crashing against the cliffs in the distance.
