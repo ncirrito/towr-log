@@ -14,7 +14,7 @@ photos:
   - file: 2026-12-05/04-rover-at-tower.jpg
     caption: "11:55 AM. Hallie pre GCPs. Starlink out and we're fired up."
   - file: 2026-12-05/05-gcp-selfie.jpg
-    caption: "11:56 AM. All 20 points in the bag."
+    caption: "11:56 AM. Thumbs up pre survey."
   - file: 2026-12-05/06-survey-targets.jpg
     caption: "12:10 PM. Survey time. Captured by Hallie as I lay out the targets."
   - file: 2026-12-05/07-coarse-sand.jpg
