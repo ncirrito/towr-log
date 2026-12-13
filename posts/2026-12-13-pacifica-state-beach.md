@@ -15,7 +15,7 @@ Woke up early and made our way to Pacifica to meet Ethan, the city's engineer. F
 
 So we headed south a bit to Linda Mar, home of the Taco Bell Cantina on the beach. A much more accessible site and a sandy beach. Waves were coming in all day with a steady offshore wind. Might need to surf tomorrow morning!
 
-Set up was slow, as plenty of pedestrians stopped by to chat and share their own opinions. Being in the parking lot, we elected to go full height on the mast. A straight offshore field of view made it easy!
+Set up was slow, as there was a lot of interest from the beach goers on what was going on! Being in the parking lot, we elected to go full height on the mast. A straight offshore field of view made it easy!
 
 Solar panels are out for the day and I'll take them with me overnight. No camping in the city, so we found a hotel right across the street with a view of the tower from our room. Makes me feel a lot more comfortable with it being out!
 
