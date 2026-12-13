@@ -17,7 +17,7 @@ So we headed south a bit to Linda Mar, home of the Taco Bell Cantina on the beac
 
 Set up was slow, as there was a lot of interest from the beach goers on what was going on! Being in the parking lot, we elected to go full height on the mast. A straight offshore field of view made it easy!
 
-Solar panels are out for the day and I'll take them with me overnight. No camping in the city, so we found a hotel right across the street with a view of the tower from our room. Makes me feel a lot more comfortable with it being out!
+Solar panels are out for the day and I'll take them with me overnight.
 
 We'll head back around sunset to get the low tide GCPs and collect the solar. Plan is to be here until Tuesday.
 
