@@ -40,5 +40,3 @@ Hallie and I went back out at sunset and knocked out the low tide GCPs. I think 
 Took two more sand grabs and put the solar panels away for the night.
 
 Signing off. The system is running smoothly!
-
-Tower crew #out
