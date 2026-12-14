@@ -20,7 +20,3 @@ Set up was slow, as there was a lot of interest from the beach goers on what was
 Solar panels are out for the day and I'll take them with me overnight.
 
 We'll head back around sunset to get the low tide GCPs and collect the solar. Plan is to be here until Tuesday.
-
-See you in the next post!
-
-Tower crew #out
