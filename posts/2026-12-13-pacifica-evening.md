@@ -5,8 +5,10 @@ day: 13
 site: Pacifica State Beach
 author: Nick
 photos:
+  - file: 2026-12-13/07-thumbs-up-survey.jpg
+    caption: "4:36 PM. Thumbs up survey."
   - file: 2026-12-13/03-sunset-gcps.jpg
-    caption: "4:51 PM. Hallie out on the low tide beach for sunset GCPs."
+    caption: "4:51 PM. Pretty sunset tonight."
   - file: 2026-12-13/04-sand-grab.jpg
     caption: "4:51 PM. Sand grab next to a GCP target. Dark and fine out here."
   - file: 2026-12-13/05-tower-dusk.jpg
