@@ -6,7 +6,7 @@ site: Pacifica State Beach
 author: Nick
 photos:
   - file: 2026-12-14/01-sharp-park-rtk-survey.jpg
-    caption: "4:07 PM. Hallie on the RTK rover, walking the Sharp Park transect toward the pier."
+    caption: "4:07 PM. Survey in progress. Sand collected for the sand team."
   - file: 2026-12-14/02-sharp-park-armoring-sunset.jpg
     caption: "4:14 PM. The armoring front at Sharp Park at sunset. Excavators, rock piles, and K-rail."
   - file: 2026-12-14/03-excavator-rock.png
