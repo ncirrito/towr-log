@@ -18,3 +18,9 @@ Woke up early and got on the road for the drive south to Santa Cruz. Along the w
 Made it to Rio Del Mar, and set up went smooth. Another great site! Fairly large waves today. Solar is set up and all is well.
 
 Found a coffee shop to take a few Zoom calls.
+
+**Evening update**
+
+Just checked in on the system, and all is well for the overnight scans.
+
+The plan for tomorrow is to do GCPs and drive the coast a bit to get 2 or 3 more sand grabs within the Monterey Bay stretch for the sand folks.
