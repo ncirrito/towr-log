@@ -24,3 +24,5 @@ Found a coffee shop to take a few Zoom calls.
 Just checked in on the system, and all is well for the overnight scans.
 
 The plan for tomorrow is to do GCPs and drive the coast a bit to get 2 or 3 more sand grabs within the Monterey Bay stretch for the sand folks.
+
+The swell is rising, so tomorrow should be a great day of collections!
